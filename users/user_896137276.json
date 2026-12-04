@@ -146,58 +146,29 @@
       "completed": false,
       "completedDates": [],
       "excludedDates": []
+    },
+    {
+      "id": "1796381975925_vk70i",
+      "type": "task",
+      "title": "Вет клиника Лес",
+      "date": "2026-12-09",
+      "time": "17:00",
+      "durationHours": "",
+      "durationMinutes": "",
+      "category": "home",
+      "notes": "",
+      "noteId": "",
+      "isYearly": false,
+      "isRecurring": false,
+      "recurringConfig": null,
+      "completed": false,
+      "completedDates": [],
+      "excludedDates": []
     }
   ],
   "habits": [],
   "notes": [],
-  "trashItems": [
-    {
-      "trashId": "1795300759800_aldgz",
-      "deletedAt": 1795300759800,
-      "originalType": "task",
-      "data": {
-        "id": "1794989302686_ilq5f",
-        "type": "pending",
-        "title": "Купить новую зубную щетку",
-        "date": "",
-        "time": "",
-        "durationHours": 0,
-        "durationMinutes": 0,
-        "category": "home",
-        "notes": "",
-        "noteId": "",
-        "isYearly": false,
-        "isRecurring": false,
-        "recurringConfig": null,
-        "completed": false,
-        "completedDates": [],
-        "excludedDates": []
-      }
-    },
-    {
-      "trashId": "1795300762466_x1f0r",
-      "deletedAt": 1795300762466,
-      "originalType": "task",
-      "data": {
-        "id": "1794989288936_vglfc",
-        "type": "pending",
-        "title": "Заказать лезвия для бритвы",
-        "date": "",
-        "time": "",
-        "durationHours": 0,
-        "durationMinutes": 0,
-        "category": "home",
-        "notes": "",
-        "noteId": "",
-        "isYearly": false,
-        "isRecurring": false,
-        "recurringConfig": null,
-        "completed": false,
-        "completedDates": [],
-        "excludedDates": []
-      }
-    }
-  ],
+  "trashItems": [],
   "settings": {
     "theme": "dark",
     "notifToday": true,
@@ -280,5 +251,5 @@
       "color": "#a855f7"
     }
   },
-  "updatedAt": "2026-11-24T08:59:44.463Z"
+  "updatedAt": "2026-12-04T10:59:38.928Z"
 }
